@@ -1,5 +1,5 @@
 const PREFIX='tree-weight-pwa-';
-const CACHE=PREFIX+'0.4.1';
+const CACHE=PREFIX+'0.4.2';
 const root=new URL('./',self.registration.scope).href;
 const files=['manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,root).href);
 async function clean(r){if(!r.ok)throw new Error('HTTP '+r.status);return new Response(await r.blob(),{status:r.status,headers:{'Content-Type':r.headers.get('Content-Type')||'text/html; charset=utf-8'}});}
